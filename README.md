@@ -1,5 +1,5 @@
 
-  <img src="synthetic-creativity-logo.png" alt="Synthetic Creativity — Ideas × Tools × Worlds" width="375">
+  <img src="synthetic-creativity-banner.png" alt="Synthetic Creativity — Ideas × Tools × Worlds" width="375">
 
 <div align="left">
 
